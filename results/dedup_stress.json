@@ -1,0 +1,30 @@
+[
+  {
+    "policy": "none",
+    "raw_events": 4,
+    "notifications": 4,
+    "alert_reduction_pct": 0.0,
+    "retained_event_recall_pct": 100.0
+  },
+  {
+    "policy": "first_per_session",
+    "raw_events": 4,
+    "notifications": 1,
+    "alert_reduction_pct": 75.0,
+    "retained_event_recall_pct": 33.33333333333333
+  },
+  {
+    "policy": "cooldown_window",
+    "raw_events": 4,
+    "notifications": 3,
+    "alert_reduction_pct": 25.0,
+    "retained_event_recall_pct": 100.0
+  },
+  {
+    "policy": "distinct_tuple_key",
+    "raw_events": 4,
+    "notifications": 3,
+    "alert_reduction_pct": 25.0,
+    "retained_event_recall_pct": 100.0
+  }
+]
